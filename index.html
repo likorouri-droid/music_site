@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя любимая музыка</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🎵 Мир Музыки</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="genres.html">Жанры</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Обратная связь</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="container">
+            <h1 class="display-4 mb-4">Мои любимые жанры музыки</h1>
+            <p class="lead">Откройте для себя мир музыки с лучшими стриминговыми сервисами</p>
+        </div>
+    </section>
+
+    <div class="container" id="quiz">
+        <div class="quiz-container">
+            <div class="text-center">
+                <h2 class="section-title">Выберите свой музыкальный сервис</h2>
+                <p class="comparison-text">
+                    Для русской музыки рекомендую <strong>Яндекс.Музыку</strong>,<br>
+                    для китайской музыки — <strong>QQ Music</strong>
+                </p>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-md-6 mb-4">
+                    <div class="app-card">
+                        <div class="app-header yandex-header">
+                            <h3>Яндекс.Музыка</h3>
+                            <p>Лучшее для русской музыки</p>
+                        </div>
+                        <div class="card-body p-4">
+                            <h5 class="mb-3">Популярные треки:</h5>
+                            <ul class="track-list">
+                                <li class="track-item"><span class="track-number">1</span><div><strong>Шадэ</strong><br><small>By Индия, Xcho, MOT</small></div></li>
+                                <li class="track-item"><span class="track-number">2</span><div><strong>ЭКСПОНАТ</strong><br><small>MIA BOYKA</small></div></li>
+                                <li class="track-item"><span class="track-number">3</span><div><strong>Мальборо</strong><br><small>SAYAN</small></div></li>
+                                <li class="track-item"><span class="track-number">4</span><div><strong>Феникс</strong><br><small>BEARWOLF</small></div></li>
+                                <li class="track-item"><span class="track-number">5</span><div><strong>Тону</strong><br><small>HOLLYFLAME</small></div></li>
+                            </ul>
+                            <div class="text-center mt-4">
+                                <a href="https://music.yandex.ru" target="_blank" class="btn-custom">Перейти в Яндекс.Музыку</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <div class="app-card">
+                        <div class="app-header qq-header">
+                            <h3>QQ Music</h3>
+                            <p>Лучшее для китайской музыки</p>
+                        </div>
+                        <div class="card-body p-4">
+                            <h5 class="mb-3">Популярные треки:</h5>
+                            <ul class="track-list">
+                                <li class="track-item"><span class="track-number">1</span><div><strong>Jay Chou</strong><br><small>Qilixiang</small></div></li>
+                                <li class="track-item"><span class="track-number">2</span><div><strong>G.E.M.</strong><br><small>Light Years Away</small></div></li>
+                                <li class="track-item"><span class="track-number">3</span><div><strong>Jackson Wang</strong><br><small>100 Ways</small></div></li>
+                                <li class="track-item"><span class="track-number">4</span><div><strong>Hua Chenyu</strong><br><small>Qi Tian</small></div></li>
+                                <li class="track-item"><span class="track-number">5</span><div><strong>Taylor Swift</strong><br><small>Anti-Hero</small></div></li>
+                            </ul>
+                            <div class="text-center mt-4">
+                                <a href="https://y.qq.com" target="_blank" class="btn-custom">Перейти в QQ Music</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <p class="h4 mb-4">Хотите узнать больше о музыкальных жанрах?</p>
+                <a href="genres.html" class="btn-custom">Смотреть жанры</a>
+                <a href="contact.html" class="btn-custom">Заказать подборку</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 </p>
+            <p>Создано с любовью к музыке </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
